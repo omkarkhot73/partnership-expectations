@@ -3,29 +3,34 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f7f3ed">
-<title>The Kind of Partnership I Want to Build</title>
+<title>Omkar Khot | Profile</title>
 <style>
 :root{--ink:#24343a;--muted:#657477;--teal:#376d68;--teal2:#e7f0ed;--cream:#f7f3ed;--paper:#fffdfa;--gold:#c38d52;--line:#e9e2d8}
-*{box-sizing:border-box}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}
-.wrap{max-width:900px;margin:auto;padding:32px 20px 64px}
-.hero{padding:66px 34px 54px;text-align:center;background:var(--paper);border:1px solid var(--line);border-radius:26px;position:relative;overflow:hidden}
-.hero:before,.hero:after{content:"";position:absolute;width:190px;height:190px;border:1px solid #e8ddd0;border-radius:50%;opacity:.6}
-.hero:before{top:-125px;left:-90px}.hero:after{bottom:-140px;right:-70px}
+.wrap{max-width:900px;margin:auto;padding:24px 20px 64px}
+nav{position:sticky;top:0;z-index:5;background:rgba(247,243,237,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);display:flex;gap:6px;overflow-x:auto;padding:10px 14px;justify-content:center}
+nav a{white-space:nowrap;text-decoration:none;color:var(--teal);font-size:.85rem;font-weight:600;padding:6px 12px;border-radius:999px}
+nav a:hover{background:var(--teal2)}
+.hero{padding:60px 30px 48px;text-align:center;background:var(--paper);border:1px solid var(--line);border-radius:26px}
 .kicker{letter-spacing:.19em;text-transform:uppercase;color:var(--teal);font-size:.72rem;font-weight:800}
-h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2.3rem,7vw,4.1rem);line-height:1.08;font-weight:500;max-width:680px;margin:18px auto}
-.subtitle{max-width:570px;margin:0 auto;color:var(--muted);font-size:1.02rem}
-.scribble{color:var(--gold);font-family:Georgia,serif;font-style:italic;margin-top:20px}
-.intro{max-width:700px;margin:30px auto 34px;text-align:center;color:var(--muted)}
-.section{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:27px 30px;margin:17px 0;box-shadow:0 5px 22px rgba(48,55,48,.025)}
+h1{font-family:Georgia,serif;font-size:clamp(2.3rem,7vw,3.8rem);line-height:1.1;font-weight:500;margin:16px auto}
+.subtitle{max-width:600px;margin:0 auto;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:22px}
+.chip{background:var(--teal2);color:var(--teal);border-radius:999px;padding:6px 14px;font-size:.84rem;font-weight:600}
+.scribble{color:var(--gold);font-family:Georgia,serif;font-style:italic;margin-top:18px}
+.section{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:27px 30px;margin:17px 0;scroll-margin-top:70px}
 .section-head{display:flex;align-items:center;gap:13px;margin-bottom:12px}
 .num{width:35px;height:35px;border-radius:50%;background:var(--teal2);color:var(--teal);display:grid;place-items:center;font-weight:800;font-size:.86rem;flex:none}
-h2{font-family:Georgia,"Times New Roman",serif;font-size:1.48rem;font-weight:500;margin:0}
+h2{font-family:Georgia,serif;font-size:1.48rem;font-weight:500;margin:0}
+h3{font-family:Georgia,serif;font-size:1.15rem;font-weight:500;margin:22px 0 4px;color:var(--teal)}
 p{margin:9px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 22px;margin-top:8px}
+.item{padding:10px 0;border-bottom:1px solid var(--line)}
+.item small{display:block;color:var(--muted);font-size:.74rem;text-transform:uppercase;letter-spacing:.08em}
+.item span{font-weight:600}
 .quote{border-left:3px solid var(--gold);padding:10px 16px;margin:15px 0;background:#fbf7f0;border-radius:0 12px 12px 0;font-family:Georgia,serif;font-size:1.08rem}
-ul{padding-left:22px;margin:10px 0}
-li{padding:3px 0}
+ul{padding-left:22px;margin:10px 0}li{padding:3px 0}
 .note{font-size:.91rem;color:var(--muted)}
 .money{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
 .money-card{padding:17px;border-radius:15px;background:#f5f7f4;border:1px solid #e4ebe5}
@@ -34,101 +39,133 @@ li{padding:3px 0}
 .money-card span{font-size:.88rem}
 .table-wrap{overflow-x:auto;margin:15px 0}
 table{width:100%;border-collapse:collapse;min-width:420px;font-size:.92rem}
-th{background:var(--teal);color:white;text-align:left;font-weight:600}
+th{background:var(--teal);color:#fff;text-align:left;font-weight:600}
 th,td{padding:12px 14px;border-bottom:1px solid var(--line)}
 tr:last-child td{border-bottom:0}
 .callout{background:var(--teal2);border:1px solid #d7e5df;border-radius:16px;padding:17px 19px;margin-top:15px}
-.closing{text-align:center;padding:48px 26px 30px}
-.closing .small{letter-spacing:.17em;text-transform:uppercase;color:var(--teal);font-weight:800;font-size:.72rem}
-.closing h2{font-size:clamp(1.7rem,5vw,2.5rem);max-width:650px;margin:13px auto}
+.closing{text-align:center;padding:30px 10px}
+.closing h2{font-size:clamp(1.5rem,4.5vw,2.1rem);max-width:650px;margin:12px auto}
 .closing p{color:var(--muted);max-width:620px;margin:12px auto}
-.footer{text-align:center;color:#8b9290;font-size:.8rem;margin-top:20px}
 .actions{display:flex;justify-content:center;gap:10px;margin:22px 0 0;flex-wrap:wrap}
-button{border:1px solid var(--teal);background:var(--teal);color:white;padding:11px 17px;border-radius:999px;font-weight:650;cursor:pointer}
+button{border:1px solid var(--teal);background:var(--teal);color:#fff;padding:11px 17px;border-radius:999px;font-weight:650;cursor:pointer}
 button.secondary{background:transparent;color:var(--teal)}
-button:hover{filter:brightness(.94)}
-@media(max-width:600px){.wrap{padding:15px 12px 40px}.hero{padding:48px 20px 40px}.section{padding:22px 19px}.money{grid-template-columns:1fr 1fr}.money-card{padding:13px}.money-card strong{font-size:1.25rem}}
-@media print{body{background:white}.wrap{max-width:none;padding:0}.hero,.section{box-shadow:none;break-inside:avoid}.actions{display:none}.section{margin:10px 0}.hero{border-radius:0}}
+.footer{text-align:center;color:#8b9290;font-size:.8rem;margin-top:20px}
+@media(max-width:600px){.wrap{padding:15px 12px 40px}.hero{padding:44px 18px 36px}.section{padding:22px 19px}.grid{grid-template-columns:1fr}.money-card{padding:13px}.money-card strong{font-size:1.25rem}}
+@media print{body{background:#fff}nav,.actions{display:none}.wrap{max-width:none;padding:0}.section{break-inside:avoid}}
 </style>
 </head>
 <body>
+<nav>
+<a href="#about">About</a><a href="#personal">Personal</a><a href="#career">Career</a><a href="#family">Family</a><a href="#interests">Interests</a><a href="#expectations">Expectations</a><a href="#contact">Contact</a>
+</nav>
 <main class="wrap">
-  <header class="hero">
-    <div class="kicker">A little about what matters to me</div>
-    <h1>The kind of partnership<br>I’d love to build</h1>
-    <p class="subtitle">Not a checklist for a perfect person. Just an honest picture of the life I hope we create together.</p>
-    <div class="scribble">With love, laughter & a little ambition. ♡</div>
-  </header>
+<header class="hero">
+<div class="kicker">Marriage profile</div>
+<h1>Omkar Khot</h1>
+<p class="subtitle">Ambitious, grounded and progressive. Looking for a partner to build a warm, balanced life with.</p>
+<div class="chips"><span class="chip">30 years</span><span class="chip">5′ 4″</span><span class="chip">Mumbai</span><span class="chip">Product Manager</span><span class="chip">MBA</span></div>
+<div class="scribble">Profile managed jointly by my parents and me. ♡</div>
+</header>
 
-  <p class="intro">I don’t expect perfection, and I don’t believe two people need to think alike about everything. But I do believe that the right relationship feels like a team: two individuals choosing to build something meaningful together.</p>
+<section class="section" id="about">
+<div class="section-head"><div class="num">01</div><h2>About me</h2></div>
+<p>I am an ambitious, grounded and progressive individual who values personal growth, meaningful relationships and a balanced approach to life. I completed my B.E. and then an MBA from Great Lakes Institute of Management.</p>
+<p>Born and brought up in Mumbai, I belong to a close-knit nuclear family.</p>
+</section>
 
-  <section class="section">
-    <div class="section-head"><div class="num">01</div><h2>The non-negotiable basics</h2></div>
-    <div class="quote">“Ladki honi chahiye, zinda honi chahiye, shuru se ladki honi chahiye.” 😂</div>
-    <p>Jokes apart, I’m looking for someone kind, emotionally present, genuine and willing to communicate. Someone who wants to be a teammate—not just a passenger—in the relationship.</p>
-  </section>
+<section class="section" id="personal">
+<div class="section-head"><div class="num">02</div><h2>Personal details</h2></div>
+<div class="grid">
+<div class="item"><small>Age</small><span>30 years</span></div>
+<div class="item"><small>Height</small><span>5 ft 4 in</span></div>
+<div class="item"><small>Place of birth</small><span>Mumbai, Maharashtra</span></div>
+<div class="item"><small>Current location</small><span>Mumbai, India</span></div>
+<div class="item"><small>Religion</small><span>Hindu</span></div>
+<div class="item"><small>Caste</small><span>Kshatriya-Bhandari</span></div>
+<div class="item"><small>Rashi</small><span>Mesh</span></div>
+<div class="item"><small>Manglik status</small><span>Non-Manglik</span></div>
+<div class="item"><small>Marital status</small><span>Never married</span></div>
+<div class="item"><small>Mother tongue</small><span>Marathi</span></div>
+<div class="item"><small>Diet</small><span>Non-vegetarian</span></div>
+</div>
+</section>
 
-  <section class="section">
-    <div class="section-head"><div class="num">02</div><h2>A partner I can trust</h2></div>
-    <p>I’d want us to be able to handle life when the other person isn’t around. That means being dependable, taking initiative and looking after things when needed.</p>
-    <p>I also hope we build a warm relationship with each other’s families. I’ll make an effort with yours, and I’d love the same from you with mine—not out of obligation, but because the people we love matter.</p>
-  </section>
+<section class="section" id="career">
+<div class="section-head"><div class="num">03</div><h2>Education & career</h2></div>
+<div class="grid">
+<div class="item"><small>Occupation</small><span>Product Manager</span></div>
+<div class="item"><small>Sector</small><span>Private sector</span></div>
+<div class="item"><small>Organisation</small><span>Vodafone Idea Limited</span></div>
+<div class="item"><small>Annual income</small><span>25–35 LPA</span></div>
+<div class="item"><small>Master’s</small><span>MBA/PGDM, Great Lakes Institute of Management</span></div>
+<div class="item"><small>Bachelor’s</small><span>B.E., Mumbai University</span></div>
+</div>
+</section>
 
-  <section class="section">
-    <div class="section-head"><div class="num">03</div><h2>Love is mutual, not a mathematical 50–50</h2></div>
-    <p>I don’t believe a relationship has to be exactly 50–50 every single day. Some days it may be 60–40, 70–30 or even 25–75. Life happens.</p>
-    <p>Sometimes I may have more to give; sometimes you may. What matters is that care, effort, affection and support flow both ways over time. It should never feel like one person is carrying the relationship alone.</p>
-  </section>
+<section class="section" id="family">
+<div class="section-head"><div class="num">04</div><h2>Family</h2></div>
+<div class="grid">
+<div class="item"><small>Family type</small><span>Nuclear</span></div>
+<div class="item"><small>Family location</small><span>Mumbai, Maharashtra</span></div>
+<div class="item"><small>Father</small><span>Retired</span></div>
+<div class="item"><small>Mother</small><span>Homemaker</span></div>
+</div>
+</section>
 
-  <section class="section">
-    <div class="section-head"><div class="num">04</div><h2>Building a life together</h2></div>
-    <p>I want to build a life with my partner, not simply build a life and expect her to fit into it. Her opinions, choices and contributions should matter as much as mine.</p>
-    <p>That means being involved together in:</p>
-    <ul><li>Family and important life decisions</li><li>Planning our future and setting shared goals</li><li>Managing the home and everyday responsibilities</li></ul>
-  </section>
+<section class="section" id="interests">
+<div class="section-head"><div class="num">05</div><h2>Interests</h2></div>
+<div class="chips" style="justify-content:flex-start"><span class="chip">Writing</span><span class="chip">Movies</span><span class="chip">Outdoor sports</span><span class="chip">Health & fitness</span><span class="chip">Food</span></div>
+</section>
 
-  <section class="section">
-    <div class="section-head"><div class="num">05</div><h2>Everyday life: food, home & teamwork</h2></div>
-    <p>I genuinely love food, and I know the basics of cooking. I’d appreciate a partner who can manage basic cooking too—or, more importantly, is willing to learn and contribute to our everyday household life.</p>
-    <p>I don’t see household responsibilities as one person’s job. We should figure out what works for us and share the load fairly, based on our schedules, strengths and circumstances.</p>
-  </section>
+<section class="section" id="expectations">
+<div class="section-head"><div class="num">06</div><h2>The partnership I’d love to build</h2></div>
+<p>I don’t expect perfection, and I don’t believe two people need to think alike about everything. But the right relationship feels like a team: two individuals choosing to build something meaningful together.</p>
 
-  <section class="section">
-    <div class="section-head"><div class="num">06</div><h2>Money: one shared future</h2></div>
-    <p>This is an important one for me, and I’d rather be transparent about it. I’d like us to agree on a percentage of our individual incomes that we both contribute to a joint account for shared goals—our home, travel, family needs, emergencies and long-term future.</p>
-    <p>The percentage would be the same for both of us, not the rupee amount. So the contribution stays proportional to what each person earns.</p>
-    <div class="money">
-      <div class="money-card"><small>My monthly income</small><strong>₹1,00,000</strong><span>25% contribution · ₹25,000</span></div>
-      <div class="money-card"><small>Partner’s monthly income</small><strong>₹50,000</strong><span>25% contribution · ₹12,500</span></div>
-    </div>
-    <div class="table-wrap">
-      <table>
-        <thead><tr><th>Example</th><th>Income</th><th>Contribution</th></tr></thead>
-        <tbody><tr><td>Me</td><td>₹1,00,000</td><td>₹25,000</td></tr><tr><td>Partner</td><td>₹50,000</td><td>₹12,500</td></tr></tbody>
-      </table>
-    </div>
-    <div class="callout"><strong>Equal commitment, not equal rupees.</strong><br>In this example, we both contribute 25% of our income. The amounts are different, and that’s completely okay. The idea is proportional contribution—not comparing salaries or keeping score.</div>
-    <p class="note">We’d decide the percentage, goals, account access and how the money is used together. Both people should feel secure, respected and comfortable with the arrangement.</p>
-  </section>
+<h3>The basics</h3>
+<div class="quote">“Ladki honi chahiye, zinda honi chahiye, shuru se ladki honi chahiye.” 😂</div>
+<p>Jokes apart, I’m looking for someone kind, emotionally present, genuine and willing to communicate. Someone who wants to be a teammate—not just a passenger—in the relationship.</p>
 
-  <section class="section">
-    <div class="section-head"><div class="num">07</div><h2>Ambition: being content, but still growing</h2></div>
-    <p>I’m someone who likes having goals and working towards them. If I own a Kia today but dream of buying a Mercedes one day, I’ll keep working towards that dream. 😂</p>
-    <p>I don’t expect my partner to have exactly the same ambitions or measure success the same way. But I do value curiosity, initiative and a growth mindset. I find it difficult to connect with a completely “whatever happens, happens” attitude when it comes to building our future.</p>
-    <p>For me, it’s about wanting to improve our lives together—while also appreciating what we already have. Ambition and gratitude can absolutely coexist.</p>
-  </section>
+<h3>A partner I can trust</h3>
+<p>I’d want us to be able to handle life when the other person isn’t around: dependable, taking initiative and looking after things when needed. I also hope we build a warm relationship with each other’s families. I’ll make an effort with yours, and I’d love the same with mine—not out of obligation, but because the people we love matter.</p>
 
-  <section class="closing">
-    <div class="small">The big picture</div>
-    <h2>I’m not looking for someone to fit into my life perfectly.</h2>
-    <p>I’m looking for someone with whom we can create a life that feels like ours—with love, laughter, shared responsibility, financial partnership and room to grow.</p>
-    <div class="scribble">A conversation starter, not a rigid rulebook. ♡</div>
-    <div class="actions">
-      <button onclick="window.print()">Save as PDF / Print</button>
-      <button class="secondary" onclick="if(navigator.share){navigator.share({title:document.title,url:location.href})}else{navigator.clipboard.writeText(location.href).then(()=>alert('Page link copied'))}">Share page</button>
-    </div>
-  </section>
-  <div class="footer">Made for an honest conversation about building a life together.</div>
+<h3>Love is mutual, not a mathematical 50–50</h3>
+<p>Some days it may be 60–40, 70–30 or even 25–75. Life happens. What matters is that care, effort, affection and support flow both ways over time, and that nobody carries the relationship alone.</p>
+
+<h3>Building a life together</h3>
+<p>I want to build a life with my partner, not build one and expect her to fit into it. Her opinions, choices and contributions should matter as much as mine. That means being involved together in:</p>
+<ul><li>Family and important life decisions</li><li>Planning our future and setting shared goals</li><li>Managing the home and everyday responsibilities</li></ul>
+
+<h3>Everyday life: food, home & teamwork</h3>
+<p>I genuinely love food, and I know the basics of cooking. I’d appreciate a partner who can manage basic cooking too—or, more importantly, is willing to learn and contribute. Household responsibilities aren’t one person’s job; we should share the load fairly, based on our schedules, strengths and circumstances.</p>
+
+<h3>Money: one shared future</h3>
+<p>I’d rather be transparent about this. I’d like us to agree on a percentage of our individual incomes that we both contribute to a joint account for shared goals—our home, travel, family needs, emergencies and long-term future. The percentage is the same for both of us, not the rupee amount, so the contribution stays proportional to what each person earns.</p>
+<div class="money">
+<div class="money-card"><small>Example: my monthly income</small><strong>₹1,00,000</strong><span>25% contribution · ₹25,000</span></div>
+<div class="money-card"><small>Example: partner’s monthly income</small><strong>₹50,000</strong><span>25% contribution · ₹12,500</span></div>
+</div>
+<div class="callout"><strong>Equal commitment, not equal rupees.</strong><br>We both contribute the same percentage. The amounts differ, and that’s completely okay. It’s proportional contribution, not comparing salaries or keeping score.</div>
+<p class="note">We’d decide the percentage, goals, account access and how the money is used together. Both people should feel secure, respected and comfortable.</p>
+
+<h3>Ambition: content, but still growing</h3>
+<p>I like having goals and working towards them. If I own a Kia today but dream of a Mercedes one day, I’ll keep working towards it. 😂 I don’t expect my partner to share the same ambitions, but I value curiosity, initiative and a growth mindset. Ambition and gratitude can absolutely coexist.</p>
+</section>
+
+<section class="section" id="contact">
+<div class="section-head"><div class="num">07</div><h2>Contact</h2></div>
+<p>Contact details are shared on request. Please reach out through my parents or via my matrimony profile (ID: USTR8335).</p>
+</section>
+
+<section class="closing">
+<h2>I’m not looking for someone to fit into my life perfectly.</h2>
+<p>I’m looking for someone with whom we can create a life that feels like ours—with love, laughter, shared responsibility and room to grow.</p>
+<div class="scribble">A conversation starter, not a rigid rulebook. ♡</div>
+<div class="actions">
+<button onclick="window.print()">Save as PDF / Print</button>
+<button class="secondary" onclick="if(navigator.share){navigator.share({title:document.title,url:location.href})}else{navigator.clipboard.writeText(location.href).then(()=>alert('Page link copied'))}">Share page</button>
+</div>
+</section>
+<div class="footer">Made for an honest conversation about building a life together.</div>
 </main>
 </body>
 </html>
