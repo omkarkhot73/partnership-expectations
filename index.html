@@ -3,68 +3,74 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f3ed">
+<meta name="description" content="Omkar Khot: a marriage profile with personal details, career, family, interests and expectations.">
+<meta property="og:title" content="Omkar Khot | Profile">
+<meta property="og:description" content="An ambitious, grounded and progressive individual looking for a partner to build a warm, balanced life together.">
 <title>Omkar Khot | Profile</title>
 <style>
-:root{--ink:#24343a;--muted:#657477;--teal:#376d68;--teal2:#e7f0ed;--cream:#f7f3ed;--paper:#fffdfa;--gold:#c38d52;--line:#e9e2d8}
+:root{--ink:#24343a;--muted:#55666a;--teal:#376d68;--teal2:#e7f0ed;--cream:#f7f3ed;--paper:#fffdfa;--gold:#8a5a1f;--goldline:#c38d52;--line:#e4dccf}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 html,body{max-width:100%;overflow-x:hidden}
 body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65;overflow-wrap:anywhere}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .wrap{max-width:900px;margin:auto;padding:20px 16px 56px}
-nav{position:sticky;top:0;z-index:5;background:rgba(247,243,237,.97);border-bottom:1px solid var(--line);display:flex;justify-content:flex-start;gap:4px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:10px 12px;scrollbar-width:none}
+nav{position:sticky;top:0;z-index:5;background:rgba(247,243,237,.97);border-bottom:1px solid var(--line);display:flex;justify-content:flex-start;gap:4px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:8px 12px;scrollbar-width:none}
 nav::-webkit-scrollbar{display:none}
-nav a{flex:none;white-space:nowrap;text-decoration:none;color:var(--teal);font-size:.85rem;font-weight:600;padding:6px 12px;border-radius:999px}
+nav a{flex:none;white-space:nowrap;text-decoration:none;color:var(--teal);font-size:.88rem;font-weight:600;padding:9px 13px;border-radius:999px}
 nav a:hover{background:var(--teal2)}
 .hero{padding:52px 22px 42px;text-align:center;background:var(--paper);border:1px solid var(--line);border-radius:24px}
-.kicker{letter-spacing:.19em;text-transform:uppercase;color:var(--teal);font-size:.72rem;font-weight:800}
+.kicker{letter-spacing:.19em;text-transform:uppercase;color:var(--teal);font-size:.75rem;font-weight:800}
 h1{font-family:Georgia,serif;font-size:clamp(2.2rem,9vw,3.8rem);line-height:1.1;font-weight:500;margin:16px auto}
 .subtitle{max-width:600px;margin:0 auto;color:var(--muted)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:22px}
-.chip{background:var(--teal2);color:var(--teal);border-radius:999px;padding:6px 14px;font-size:.84rem;font-weight:600}
-a.job{display:inline-block;max-width:100%;background:var(--teal);color:#fff;text-decoration:underline;text-underline-offset:3px;border-radius:14px;padding:9px 16px;font-size:.88rem;font-weight:600;line-height:1.4}
-a.job:hover{filter:brightness(.92)}
+.chip{background:var(--teal2);color:#285650;border-radius:999px;padding:6px 14px;font-size:.86rem;font-weight:600}
+a.job{display:inline-block;max-width:100%;background:var(--teal);color:#fff;text-decoration:underline;text-underline-offset:3px;border-radius:14px;padding:11px 18px;font-size:.9rem;font-weight:600;line-height:1.4}
+a.job:hover{background:#2c5a56}
 .jobrow{margin-top:14px;text-align:center}
 .section{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:24px 22px;margin:16px 0;scroll-margin-top:64px}
 .section-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}
-.num{width:35px;height:35px;border-radius:50%;background:var(--teal2);color:var(--teal);display:grid;place-items:center;font-weight:800;font-size:.86rem;flex:none}
-h2{font-family:Georgia,serif;font-size:1.4rem;font-weight:500;margin:0;min-width:0}
+.num{width:35px;height:35px;border-radius:50%;background:var(--teal2);color:#285650;display:grid;place-items:center;font-weight:800;font-size:.86rem;flex:none}
+h2{font-family:Georgia,serif;font-size:1.4rem;font-weight:500;margin:0;min-width:0;line-height:1.3}
 h3{font-family:Georgia,serif;font-size:1.15rem;font-weight:500;margin:22px 0 4px;color:var(--teal)}
 p{margin:9px 0}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 22px;margin-top:8px}
 .item{padding:10px 0;border-bottom:1px solid var(--line);min-width:0}
-.item small{display:block;color:var(--muted);font-size:.74rem;text-transform:uppercase;letter-spacing:.08em}
+.item small{display:block;color:var(--muted);font-size:.76rem;text-transform:uppercase;letter-spacing:.08em}
 .item span,.item a{font-weight:600}
-.item a{color:var(--teal)}
-.quote{border-left:3px solid var(--gold);padding:10px 16px;margin:15px 0;background:#fbf7f0;border-radius:0 12px 12px 0;font-family:Georgia,serif;font-size:1.05rem}
+.item a{color:var(--teal);text-decoration:underline;text-underline-offset:3px}
+.quote{border-left:3px solid var(--goldline);padding:10px 16px;margin:15px 0;background:#faf4ea;border-radius:0 12px 12px 0;font-family:Georgia,serif;font-size:1.05rem}
 ul{padding-left:22px;margin:10px 0}li{padding:3px 0}
-.note{font-size:.91rem;color:var(--muted)}
+.note{font-size:.92rem;color:var(--muted)}
 .money{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}
-.money-card{padding:15px;border-radius:15px;background:#f5f7f4;border:1px solid #e4ebe5;min-width:0}
-.money-card small{display:block;color:var(--muted);font-size:.78rem}
+.money-card{padding:15px;border-radius:15px;background:#f3f6f3;border:1px solid #dde6df;min-width:0}
+.money-card small{display:block;color:var(--muted);font-size:.8rem}
 .money-card strong{display:block;font-size:1.35rem;color:var(--teal);margin:3px 0}
-.money-card span{font-size:.88rem}
-.callout{background:var(--teal2);border:1px solid #d7e5df;border-radius:16px;padding:16px 18px;margin-top:15px}
+.money-card span{font-size:.9rem}
+.callout{background:var(--teal2);border:1px solid #cfe0d9;border-radius:16px;padding:16px 18px;margin-top:15px}
 .closing{text-align:center;padding:30px 6px}
 .closing h2{font-size:clamp(1.4rem,5.5vw,2.1rem);max-width:650px;margin:12px auto}
 .closing p{color:var(--muted);max-width:620px;margin:12px auto}
 .scribble{color:var(--gold);font-family:Georgia,serif;font-style:italic;margin-top:18px}
 .actions{display:flex;justify-content:center;gap:10px;margin:22px 0 0;flex-wrap:wrap}
-button{border:1px solid var(--teal);background:var(--teal);color:#fff;padding:11px 17px;border-radius:999px;font-weight:650;cursor:pointer}
+button{border:1px solid var(--teal);background:var(--teal);color:#fff;padding:12px 18px;border-radius:999px;font-weight:650;font-size:.95rem;cursor:pointer}
 button.secondary{background:transparent;color:var(--teal)}
-.footer{text-align:center;color:#8b9290;font-size:.8rem;margin-top:20px}
+.footer{text-align:center;color:#5f6b6e;font-size:.82rem;margin-top:20px}
 @media(max-width:600px){.wrap{padding:12px 10px 40px}.hero{padding:40px 16px 32px}.section{padding:20px 16px}.grid{grid-template-columns:minmax(0,1fr)}.money{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{body{background:#fff}nav,.actions{display:none}.wrap{max-width:none;padding:0}.section{break-inside:avoid}}
 </style>
 </head>
 <body>
-<nav>
+<nav aria-label="Sections">
 <a href="#about">About</a><a href="#personal">Personal</a><a href="#career">Career</a><a href="#family">Family</a><a href="#interests">Interests</a><a href="#expectations">Expectations</a><a href="#contact">Contact</a>
 </nav>
 <main class="wrap">
 <header class="hero">
 <div class="kicker">Marriage profile</div>
 <h1>Omkar Khot</h1>
-<p class="subtitle">Ambitious, grounded and progressive. Looking for a partner to build a warm, balanced life with.</p>
+<p class="subtitle">An ambitious, grounded and progressive individual, looking for a partner to build a warm, balanced life together.</p>
 <div class="chips"><span class="chip">Mumbai</span><span class="chip">MBA</span><span class="chip">B.E.</span></div>
 <div class="jobrow"><a class="job" href="https://omkarkhot73.github.io/omkar-khot-portfolio/" target="_blank" rel="noopener">Assistant General Manager (Product Manager) - Vodafone Idea Limited ↗</a></div>
 </header>
@@ -95,14 +101,14 @@ button.secondary{background:transparent;color:var(--teal)}
 </section>
 
 <section class="section" id="career">
-<div class="section-head"><div class="num">03</div><h2>Education & career</h2></div>
+<div class="section-head"><div class="num">03</div><h2>Education and career</h2></div>
 <div class="grid">
 <div class="item"><small>Occupation</small><a href="https://omkarkhot73.github.io/omkar-khot-portfolio/" target="_blank" rel="noopener">Assistant General Manager (Product Manager) ↗</a></div>
 <div class="item"><small>Organisation</small><span>Vodafone Idea Limited</span></div>
 <div class="item"><small>Sector</small><span>Private sector</span></div>
 <div class="item"><small>Annual income</small><span>25–35 LPA</span></div>
-<div class="item"><small>Master’s</small><span>MBA, Great Lakes Institute of Management</span></div>
-<div class="item"><small>Bachelor’s</small><span>B.E., VIT</span></div>
+<div class="item"><small>Master’s degree</small><span>MBA, Great Lakes Institute of Management</span></div>
+<div class="item"><small>Bachelor’s degree</small><span>B.E., VIT (Mumbai University)</span></div>
 </div>
 </section>
 
@@ -118,16 +124,16 @@ button.secondary{background:transparent;color:var(--teal)}
 
 <section class="section" id="interests">
 <div class="section-head"><div class="num">05</div><h2>Interests</h2></div>
-<div class="chips" style="justify-content:flex-start"><span class="chip">Poems</span><span class="chip">Music</span><span class="chip">Long drives</span><span class="chip">Health & fitness</span><span class="chip">Food</span><span class="chip">Coffee brewing</span></div>
+<div class="chips" style="justify-content:flex-start"><span class="chip">Poems</span><span class="chip">Music</span><span class="chip">Long drives</span><span class="chip">Health and fitness</span><span class="chip">Food</span><span class="chip">Coffee brewing</span></div>
 </section>
 
 <section class="section" id="expectations">
-<div class="section-head"><div class="num">06</div><h2>The partnership I’d love to build</h2></div>
-<p>I don’t expect perfection, and I don’t believe two people need to think alike about everything. But the right relationship feels like a team: two individuals choosing to build something meaningful together.</p>
+<div class="section-head"><div class="num">06</div><h2>Expectations: the partnership I’d love to build</h2></div>
+<p>I don’t expect perfection, and I don’t believe two people need to think alike about everything. But I do believe the right relationship feels like a team: two individuals choosing to build something meaningful together.</p>
 
 <h3>The basics</h3>
 <div class="quote">“Ladki honi chahiye, zinda honi chahiye, shuru se ladki honi chahiye.”</div>
-<p>Jokes apart, I’m looking for someone kind, emotionally present, genuine and willing to communicate. Someone who wants to be a teammate—not just a passenger—in the relationship.</p>
+<p>Jokes aside, I’m looking for someone kind, emotionally present, genuine and willing to communicate. Someone who wants to be a teammate—not just a passenger—in the relationship.</p>
 
 <h3>A partner I can trust</h3>
 <p>I’d want us to be able to handle life when the other person isn’t around: dependable, taking initiative and looking after things when needed. I also hope we build a warm relationship with each other’s families. I’ll make an effort with yours, and I’d love the same with mine—not out of obligation, but because the people we love matter.</p>
@@ -139,7 +145,7 @@ button.secondary{background:transparent;color:var(--teal)}
 <p>I want to build a life with my partner, not build one and expect her to fit into it. Her opinions, choices and contributions should matter as much as mine. That means being involved together in:</p>
 <ul><li>Family and important life decisions</li><li>Planning our future and setting shared goals</li><li>Managing the home and everyday responsibilities</li></ul>
 
-<h3>Everyday life: food, home & teamwork</h3>
+<h3>Everyday life: food, home and teamwork</h3>
 <p>I genuinely love food, and I know the basics of cooking. I’d appreciate a partner who can manage basic cooking too—or, more importantly, is willing to learn and contribute. Household responsibilities aren’t one person’s job; we should share the load fairly, based on our schedules, strengths and circumstances.</p>
 
 <h3>Money: one shared future</h3>
@@ -159,7 +165,6 @@ button.secondary{background:transparent;color:var(--teal)}
 <div class="section-head"><div class="num">07</div><h2>Contact</h2></div>
 <div class="grid">
 <div class="item"><small>Phone number</small><a href="tel:+919833776941">9833776941</a></div>
-<div class="item"><small>Matrimony profile ID</small><span>USTR8335</span></div>
 </div>
 </section>
 
