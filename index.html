@@ -6,51 +6,53 @@
 <title>Omkar Khot | Profile</title>
 <style>
 :root{--ink:#24343a;--muted:#657477;--teal:#376d68;--teal2:#e7f0ed;--cream:#f7f3ed;--paper:#fffdfa;--gold:#c38d52;--line:#e9e2d8}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}
-.wrap{max-width:900px;margin:auto;padding:24px 20px 64px}
-nav{position:sticky;top:0;z-index:5;background:rgba(247,243,237,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);display:flex;gap:6px;overflow-x:auto;padding:10px 14px;justify-content:center}
-nav a{white-space:nowrap;text-decoration:none;color:var(--teal);font-size:.85rem;font-weight:600;padding:6px 12px;border-radius:999px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65;overflow-wrap:anywhere}
+.wrap{max-width:900px;margin:auto;padding:20px 16px 56px}
+nav{position:sticky;top:0;z-index:5;background:rgba(247,243,237,.97);border-bottom:1px solid var(--line);display:flex;justify-content:flex-start;gap:4px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:10px 12px;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;white-space:nowrap;text-decoration:none;color:var(--teal);font-size:.85rem;font-weight:600;padding:6px 12px;border-radius:999px}
 nav a:hover{background:var(--teal2)}
-.hero{padding:60px 30px 48px;text-align:center;background:var(--paper);border:1px solid var(--line);border-radius:26px}
+.hero{padding:52px 22px 42px;text-align:center;background:var(--paper);border:1px solid var(--line);border-radius:24px}
 .kicker{letter-spacing:.19em;text-transform:uppercase;color:var(--teal);font-size:.72rem;font-weight:800}
-h1{font-family:Georgia,serif;font-size:clamp(2.3rem,7vw,3.8rem);line-height:1.1;font-weight:500;margin:16px auto}
+h1{font-family:Georgia,serif;font-size:clamp(2.2rem,9vw,3.8rem);line-height:1.1;font-weight:500;margin:16px auto}
 .subtitle{max-width:600px;margin:0 auto;color:var(--muted)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:22px}
 .chip{background:var(--teal2);color:var(--teal);border-radius:999px;padding:6px 14px;font-size:.84rem;font-weight:600}
-.scribble{color:var(--gold);font-family:Georgia,serif;font-style:italic;margin-top:18px}
-.section{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:27px 30px;margin:17px 0;scroll-margin-top:70px}
-.section-head{display:flex;align-items:center;gap:13px;margin-bottom:12px}
+a.job{display:inline-block;max-width:100%;background:var(--teal);color:#fff;text-decoration:underline;text-underline-offset:3px;border-radius:14px;padding:9px 16px;font-size:.88rem;font-weight:600;line-height:1.4}
+a.job:hover{filter:brightness(.92)}
+.jobrow{margin-top:14px;text-align:center}
+.section{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:24px 22px;margin:16px 0;scroll-margin-top:64px}
+.section-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}
 .num{width:35px;height:35px;border-radius:50%;background:var(--teal2);color:var(--teal);display:grid;place-items:center;font-weight:800;font-size:.86rem;flex:none}
-h2{font-family:Georgia,serif;font-size:1.48rem;font-weight:500;margin:0}
+h2{font-family:Georgia,serif;font-size:1.4rem;font-weight:500;margin:0;min-width:0}
 h3{font-family:Georgia,serif;font-size:1.15rem;font-weight:500;margin:22px 0 4px;color:var(--teal)}
 p{margin:9px 0}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 22px;margin-top:8px}
-.item{padding:10px 0;border-bottom:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 22px;margin-top:8px}
+.item{padding:10px 0;border-bottom:1px solid var(--line);min-width:0}
 .item small{display:block;color:var(--muted);font-size:.74rem;text-transform:uppercase;letter-spacing:.08em}
-.item span{font-weight:600}
-.quote{border-left:3px solid var(--gold);padding:10px 16px;margin:15px 0;background:#fbf7f0;border-radius:0 12px 12px 0;font-family:Georgia,serif;font-size:1.08rem}
+.item span,.item a{font-weight:600}
+.item a{color:var(--teal)}
+.quote{border-left:3px solid var(--gold);padding:10px 16px;margin:15px 0;background:#fbf7f0;border-radius:0 12px 12px 0;font-family:Georgia,serif;font-size:1.05rem}
 ul{padding-left:22px;margin:10px 0}li{padding:3px 0}
 .note{font-size:.91rem;color:var(--muted)}
-.money{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
-.money-card{padding:17px;border-radius:15px;background:#f5f7f4;border:1px solid #e4ebe5}
+.money{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}
+.money-card{padding:15px;border-radius:15px;background:#f5f7f4;border:1px solid #e4ebe5;min-width:0}
 .money-card small{display:block;color:var(--muted);font-size:.78rem}
-.money-card strong{display:block;font-size:1.45rem;color:var(--teal);margin:3px 0}
+.money-card strong{display:block;font-size:1.35rem;color:var(--teal);margin:3px 0}
 .money-card span{font-size:.88rem}
-.table-wrap{overflow-x:auto;margin:15px 0}
-table{width:100%;border-collapse:collapse;min-width:420px;font-size:.92rem}
-th{background:var(--teal);color:#fff;text-align:left;font-weight:600}
-th,td{padding:12px 14px;border-bottom:1px solid var(--line)}
-tr:last-child td{border-bottom:0}
-.callout{background:var(--teal2);border:1px solid #d7e5df;border-radius:16px;padding:17px 19px;margin-top:15px}
-.closing{text-align:center;padding:30px 10px}
-.closing h2{font-size:clamp(1.5rem,4.5vw,2.1rem);max-width:650px;margin:12px auto}
+.callout{background:var(--teal2);border:1px solid #d7e5df;border-radius:16px;padding:16px 18px;margin-top:15px}
+.closing{text-align:center;padding:30px 6px}
+.closing h2{font-size:clamp(1.4rem,5.5vw,2.1rem);max-width:650px;margin:12px auto}
 .closing p{color:var(--muted);max-width:620px;margin:12px auto}
+.scribble{color:var(--gold);font-family:Georgia,serif;font-style:italic;margin-top:18px}
 .actions{display:flex;justify-content:center;gap:10px;margin:22px 0 0;flex-wrap:wrap}
 button{border:1px solid var(--teal);background:var(--teal);color:#fff;padding:11px 17px;border-radius:999px;font-weight:650;cursor:pointer}
 button.secondary{background:transparent;color:var(--teal)}
 .footer{text-align:center;color:#8b9290;font-size:.8rem;margin-top:20px}
-@media(max-width:600px){.wrap{padding:15px 12px 40px}.hero{padding:44px 18px 36px}.section{padding:22px 19px}.grid{grid-template-columns:1fr}.money-card{padding:13px}.money-card strong{font-size:1.25rem}}
+@media(max-width:600px){.wrap{padding:12px 10px 40px}.hero{padding:40px 16px 32px}.section{padding:20px 16px}.grid{grid-template-columns:minmax(0,1fr)}.money{grid-template-columns:minmax(0,1fr)}}
 @media print{body{background:#fff}nav,.actions{display:none}.wrap{max-width:none;padding:0}.section{break-inside:avoid}}
 </style>
 </head>
@@ -63,22 +65,24 @@ button.secondary{background:transparent;color:var(--teal)}
 <div class="kicker">Marriage profile</div>
 <h1>Omkar Khot</h1>
 <p class="subtitle">Ambitious, grounded and progressive. Looking for a partner to build a warm, balanced life with.</p>
-<div class="chips"><span class="chip">30 years</span><span class="chip">5′ 4″</span><span class="chip">Mumbai</span><span class="chip">Product Manager</span><span class="chip">MBA</span></div>
-<div class="scribble">Profile managed jointly by my parents and me. ♡</div>
+<div class="chips"><span class="chip">Mumbai</span><span class="chip">MBA</span><span class="chip">B.E.</span></div>
+<div class="jobrow"><a class="job" href="https://omkarkhot73.github.io/omkar-khot-portfolio/" target="_blank" rel="noopener">Assistant General Manager (Product Manager) - Vodafone Idea Limited ↗</a></div>
 </header>
 
 <section class="section" id="about">
 <div class="section-head"><div class="num">01</div><h2>About me</h2></div>
-<p>I am an ambitious, grounded and progressive individual who values personal growth, meaningful relationships and a balanced approach to life. I completed my B.E. and then an MBA from Great Lakes Institute of Management.</p>
-<p>Born and brought up in Mumbai, I belong to a close-knit nuclear family.</p>
+<p>I am an ambitious, grounded, and progressive individual who values personal growth, meaningful relationships, and a balanced approach to life. I have completed my B.E. from VIT and MBA from Great Lakes Institute of Management.</p>
+<p>Born and brought up in Mumbai, Maharashtra, I belong to a close-knit and well-cultured family. Family has played an important role in shaping my values, outlook, and personality. I believe in being respectful, dependable, and present for the people who matter.</p>
+<p>I am naturally curious and enjoy learning, creating, and working towards meaningful goals. I appreciate thoughtful conversations, new ideas, and experiences that help one grow. In my free time, I enjoy writing poetry, learning the piano, staying active through regular gym workouts, and spending quality time with family and friends. I also enjoy travelling and exploring places, food, and different perspectives.</p>
+<p>I am looking for a caring, understanding, and respectful partner with whom I can share ease, friendship, laughter, and mutual support. For me, a good relationship is one where both individuals can be themselves, encourage each other’s aspirations, and build a life filled with warmth, trust, and shared experiences.</p>
 </section>
 
 <section class="section" id="personal">
 <div class="section-head"><div class="num">02</div><h2>Personal details</h2></div>
 <div class="grid">
-<div class="item"><small>Age</small><span>30 years</span></div>
-<div class="item"><small>Height</small><span>5 ft 4 in</span></div>
-<div class="item"><small>Place of birth</small><span>Mumbai, Maharashtra</span></div>
+<div class="item"><small>Date of birth</small><span>11 June 1996</span></div>
+<div class="item"><small>Time of birth</small><span>21:18</span></div>
+<div class="item"><small>Place of birth</small><span>Mumbai</span></div>
 <div class="item"><small>Current location</small><span>Mumbai, India</span></div>
 <div class="item"><small>Religion</small><span>Hindu</span></div>
 <div class="item"><small>Caste</small><span>Kshatriya-Bhandari</span></div>
@@ -93,12 +97,12 @@ button.secondary{background:transparent;color:var(--teal)}
 <section class="section" id="career">
 <div class="section-head"><div class="num">03</div><h2>Education & career</h2></div>
 <div class="grid">
-<div class="item"><small>Occupation</small><span>Product Manager</span></div>
-<div class="item"><small>Sector</small><span>Private sector</span></div>
+<div class="item"><small>Occupation</small><a href="https://omkarkhot73.github.io/omkar-khot-portfolio/" target="_blank" rel="noopener">Assistant General Manager (Product Manager) ↗</a></div>
 <div class="item"><small>Organisation</small><span>Vodafone Idea Limited</span></div>
+<div class="item"><small>Sector</small><span>Private sector</span></div>
 <div class="item"><small>Annual income</small><span>25–35 LPA</span></div>
-<div class="item"><small>Master’s</small><span>MBA/PGDM, Great Lakes Institute of Management</span></div>
-<div class="item"><small>Bachelor’s</small><span>B.E., Mumbai University</span></div>
+<div class="item"><small>Master’s</small><span>MBA, Great Lakes Institute of Management</span></div>
+<div class="item"><small>Bachelor’s</small><span>B.E., VIT</span></div>
 </div>
 </section>
 
@@ -114,7 +118,7 @@ button.secondary{background:transparent;color:var(--teal)}
 
 <section class="section" id="interests">
 <div class="section-head"><div class="num">05</div><h2>Interests</h2></div>
-<div class="chips" style="justify-content:flex-start"><span class="chip">Writing</span><span class="chip">Movies</span><span class="chip">Outdoor sports</span><span class="chip">Health & fitness</span><span class="chip">Food</span></div>
+<div class="chips" style="justify-content:flex-start"><span class="chip">Poems</span><span class="chip">Music</span><span class="chip">Long drives</span><span class="chip">Health & fitness</span><span class="chip">Food</span><span class="chip">Coffee brewing</span></div>
 </section>
 
 <section class="section" id="expectations">
@@ -122,7 +126,7 @@ button.secondary{background:transparent;color:var(--teal)}
 <p>I don’t expect perfection, and I don’t believe two people need to think alike about everything. But the right relationship feels like a team: two individuals choosing to build something meaningful together.</p>
 
 <h3>The basics</h3>
-<div class="quote">“Ladki honi chahiye, zinda honi chahiye, shuru se ladki honi chahiye.” 😂</div>
+<div class="quote">“Ladki honi chahiye, zinda honi chahiye, shuru se ladki honi chahiye.”</div>
 <p>Jokes apart, I’m looking for someone kind, emotionally present, genuine and willing to communicate. Someone who wants to be a teammate—not just a passenger—in the relationship.</p>
 
 <h3>A partner I can trust</h3>
@@ -148,12 +152,15 @@ button.secondary{background:transparent;color:var(--teal)}
 <p class="note">We’d decide the percentage, goals, account access and how the money is used together. Both people should feel secure, respected and comfortable.</p>
 
 <h3>Ambition: content, but still growing</h3>
-<p>I like having goals and working towards them. If I own a Kia today but dream of a Mercedes one day, I’ll keep working towards it. 😂 I don’t expect my partner to share the same ambitions, but I value curiosity, initiative and a growth mindset. Ambition and gratitude can absolutely coexist.</p>
+<p>I like having goals and working towards them. If I own a Kia today but dream of a Mercedes one day, I’ll keep working towards it. I don’t expect my partner to share the same ambitions, but I value curiosity, initiative and a growth mindset. Ambition and gratitude can absolutely coexist.</p>
 </section>
 
 <section class="section" id="contact">
 <div class="section-head"><div class="num">07</div><h2>Contact</h2></div>
-<p>Contact details are shared on request. Please reach out through my parents or via my matrimony profile (ID: USTR8335).</p>
+<div class="grid">
+<div class="item"><small>Phone number</small><a href="tel:+919833776941">9833776941</a></div>
+<div class="item"><small>Matrimony profile ID</small><span>USTR8335</span></div>
+</div>
 </section>
 
 <section class="closing">
