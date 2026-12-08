@@ -40,6 +40,14 @@ p{margin:9px 0}
 .item small{display:block;color:var(--muted);font-size:.76rem;text-transform:uppercase;letter-spacing:.08em}
 .item span,.item a{font-weight:600}
 .item a{color:var(--teal);text-decoration:underline;text-underline-offset:3px}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:10px}
+.gallery button{padding:0;border:1px solid var(--line);background:var(--teal2);border-radius:14px;overflow:hidden;cursor:zoom-in;aspect-ratio:3/4;display:block;width:100%}
+.gallery img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block}
+.gallery button:hover img{filter:brightness(.93)}
+dialog.lightbox{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh;overflow:visible}
+dialog.lightbox::backdrop{background:rgba(20,28,30,.85)}
+dialog.lightbox img{max-width:96vw;max-height:88vh;display:block;margin:auto;border-radius:12px}
+dialog.lightbox .close{display:block;margin:0 auto 10px;background:#fff;color:var(--ink);border:0;border-radius:999px;padding:10px 20px}
 .quote{border-left:3px solid var(--goldline);padding:10px 16px;margin:15px 0;background:#faf4ea;border-radius:0 12px 12px 0;font-family:Georgia,serif;font-size:1.05rem}
 ul{padding-left:22px;margin:10px 0}li{padding:3px 0}
 .note{font-size:.92rem;color:var(--muted)}
@@ -54,17 +62,17 @@ ul{padding-left:22px;margin:10px 0}li{padding:3px 0}
 .closing p{color:var(--muted);max-width:620px;margin:12px auto}
 .scribble{color:var(--gold);font-family:Georgia,serif;font-style:italic;margin-top:18px}
 .actions{display:flex;justify-content:center;gap:10px;margin:22px 0 0;flex-wrap:wrap}
-button{border:1px solid var(--teal);background:var(--teal);color:#fff;padding:12px 18px;border-radius:999px;font-weight:650;font-size:.95rem;cursor:pointer}
+button.pill{border:1px solid var(--teal);background:var(--teal);color:#fff;padding:12px 18px;border-radius:999px;font-weight:650;font-size:.95rem;cursor:pointer}
 button.secondary{background:transparent;color:var(--teal)}
 .footer{text-align:center;color:#5f6b6e;font-size:.82rem;margin-top:20px}
-@media(max-width:600px){.wrap{padding:12px 10px 40px}.hero{padding:40px 16px 32px}.section{padding:20px 16px}.grid{grid-template-columns:minmax(0,1fr)}.money{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.wrap{padding:12px 10px 40px}.hero{padding:40px 16px 32px}.section{padding:20px 16px}.grid{grid-template-columns:minmax(0,1fr)}.money{grid-template-columns:minmax(0,1fr)}.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{body{background:#fff}nav,.actions{display:none}.wrap{max-width:none;padding:0}.section{break-inside:avoid}}
 </style>
 </head>
 <body>
 <nav aria-label="Sections">
-<a href="#about">About</a><a href="#personal">Personal</a><a href="#career">Career</a><a href="#family">Family</a><a href="#interests">Interests</a><a href="#expectations">Expectations</a><a href="#contact">Contact</a>
+<a href="#about">About</a><a href="#personal">Personal</a><a href="#career">Career</a><a href="#family">Family</a><a href="#interests">Interests</a><a href="#gallery">Gallery</a><a href="#expectations">Expectations</a><a href="#contact">Contact</a>
 </nav>
 <main class="wrap">
 <header class="hero">
@@ -127,8 +135,19 @@ button.secondary{background:transparent;color:var(--teal)}
 <div class="chips" style="justify-content:flex-start"><span class="chip">Poems</span><span class="chip">Music</span><span class="chip">Long drives</span><span class="chip">Health and fitness</span><span class="chip">Food</span><span class="chip">Coffee brewing</span></div>
 </section>
 
+<section class="section" id="gallery">
+<div class="section-head"><div class="num">06</div><h2>Gallery</h2></div>
+<div class="gallery">
+<button type="button" data-full="photos/photo1.png" aria-label="Open photo 1"><img src="photos/photo1.png" alt="Photo 1 of Omkar Khot" loading="lazy"></button>
+<button type="button" data-full="photos/photo2.jpg" aria-label="Open photo 2"><img src="photos/photo2.jpg" alt="Photo 2 of Omkar Khot" loading="lazy"></button>
+<button type="button" data-full="photos/photo3.jpg" aria-label="Open photo 3"><img src="photos/photo3.jpg" alt="Photo 3 of Omkar Khot" loading="lazy"></button>
+<button type="button" data-full="photos/photo4.jpg" aria-label="Open photo 4"><img src="photos/photo4.jpg" alt="Photo 4 of Omkar Khot" loading="lazy"></button>
+</div>
+<dialog class="lightbox" id="lightbox"><button type="button" class="close" id="lbclose">Close</button><img id="lbimg" alt=""></dialog>
+</section>
+
 <section class="section" id="expectations">
-<div class="section-head"><div class="num">06</div><h2>Expectations: the partnership I’d love to build</h2></div>
+<div class="section-head"><div class="num">07</div><h2>Expectations: the partnership I’d love to build</h2></div>
 <p>I don’t expect perfection, and I don’t believe two people need to think alike about everything. But I do believe the right relationship feels like a team: two individuals choosing to build something meaningful together.</p>
 
 <h3>The basics</h3>
@@ -162,7 +181,7 @@ button.secondary{background:transparent;color:var(--teal)}
 </section>
 
 <section class="section" id="contact">
-<div class="section-head"><div class="num">07</div><h2>Contact</h2></div>
+<div class="section-head"><div class="num">08</div><h2>Contact</h2></div>
 <div class="grid">
 <div class="item"><small>Phone number</small><a href="tel:+919833776941">9833776941</a></div>
 </div>
@@ -173,11 +192,17 @@ button.secondary{background:transparent;color:var(--teal)}
 <p>I’m looking for someone with whom we can create a life that feels like ours—with love, laughter, shared responsibility and room to grow.</p>
 <div class="scribble">A conversation starter, not a rigid rulebook. ♡</div>
 <div class="actions">
-<button onclick="window.print()">Save as PDF / Print</button>
-<button class="secondary" onclick="if(navigator.share){navigator.share({title:document.title,url:location.href})}else{navigator.clipboard.writeText(location.href).then(()=>alert('Page link copied'))}">Share page</button>
+<button type="button" class="pill" onclick="window.print()">Save as PDF / Print</button>
+<button type="button" class="pill secondary" onclick="if(navigator.share){navigator.share({title:document.title,url:location.href})}else{navigator.clipboard.writeText(location.href).then(()=>alert('Page link copied'))}">Share page</button>
 </div>
 </section>
 <div class="footer">Made for an honest conversation about building a life together.</div>
 </main>
+<script>
+(function(){var d=document.getElementById('lightbox'),i=document.getElementById('lbimg');
+document.querySelectorAll('.gallery button').forEach(function(b){b.addEventListener('click',function(){i.src=b.dataset.full;i.alt=b.querySelector('img').alt;d.showModal();});});
+document.getElementById('lbclose').addEventListener('click',function(){d.close();});
+d.addEventListener('click',function(e){if(e.target===d)d.close();});})();
+</script>
 </body>
 </html>
